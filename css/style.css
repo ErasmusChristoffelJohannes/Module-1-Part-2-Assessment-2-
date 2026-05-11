@@ -1,0 +1,353 @@
+/* CSS Body Reset*/
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-image: url(../images/background.png);
+    background-size: cover;
+}
+
+/* Header Styles */
+
+header {
+    width: 100%;
+    height: 150px;
+    background-color: #4CAF50;
+    text-align: center;
+    border: 2px solid #333;
+}
+
+header img {
+    height: 100%;
+    width: auto;
+}
+
+/* Navigation Styles */
+
+nav {
+    width: 100%;
+    background-color: #333;
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+nav li {
+    margin-right: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 14px 20px;
+    display: block;
+}
+
+nav a:hover {
+    background-color: #575757;
+    border-radius: 4px;
+}
+
+/* Main Content Styles */
+
+section {
+    padding: 20px;
+    background-color: rgba(255, 255, 255, 0.8);
+    margin: 20px;
+    border-radius: 8px;
+}
+
+h1 {
+    text-align: center;
+}
+
+#shop {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    padding: 40px;
+    color: #090909;
+    border-radius: 12px;
+    background-color: rgba(255, 255, 255, 0.8);
+    margin: 10px;
+}
+
+/* LEFT SECTION */
+#left {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#left img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+    object-fit: cover;
+}
+
+/* CENTER SECTION */
+#center {
+    flex: 1.2;
+    text-align: left;
+}
+
+#center h2 {
+    font-size: 28px;
+    margin-bottom: 15px;
+    color: #ff3b3b; /* accent color */
+}
+
+#center ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+#center ul li {
+    margin-bottom: 10px;
+    font-size: 16px;
+    padding-left: 20px;
+    position: relative;
+}
+
+#center ul li::before {
+    content: "✓";
+    position: absolute;
+    left: 0;
+    color: #ff3b3b;
+}
+
+/* RIGHT SECTION */
+#right {
+    flex: 0.8;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+#right h2 {
+    margin-bottom: 10px;
+    font-size: 22px;
+}
+
+#right img {
+    width: 60px;
+    height: auto;
+    transition: transform 0.3s ease;
+}
+
+#right:hover {
+    transform: translateY(-5px);
+}
+
+#right:hover img {
+    transform: translateX(8px);
+}
+
+#right a {
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+/* form styles */
+
+/* Container styling */
+form {
+    max-width: 500px;
+    margin: 2rem auto;
+    padding: 2.5rem;
+    background-color: #ffffff;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+/* Title styling */
+h2 {
+    color: #1a1a1a;
+    margin-top: 0;
+    margin-bottom: 1.5rem;
+    font-size: 1.75rem;
+    text-align: center;
+}
+
+/* Label styling */
+label {
+    display: block;
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: #4a4a4a;
+    margin-bottom: 0.5rem;
+}
+
+/* Common input/textarea styling */
+input[type="text"],
+input[type="email"],
+textarea {
+    width: 100%;
+    padding: 0.8rem;
+    border: 1.5px solid #e1e1e1;
+    border-radius: 8px;
+    font-size: 1rem;
+    box-sizing: border-box;
+    transition: all 0.3s ease;
+}
+
+/* Focus effects */
+input:focus,
+textarea:focus {
+    outline: none;
+    border-color: #4f46e5;
+    box-shadow: 0 0 0 4px rgba(79, 70, 229, 0.1);
+}
+
+/* Textarea specific */
+textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+/* Submit button */
+input[type="submit"] {
+    width: 100%;
+    background-color: #4f46e5;
+    color: white;
+    border: none;
+    padding: 1rem;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: transform 0.1s ease, background-color 0.2s ease;
+}
+
+input[type="submit"]:hover {
+    background-color: #4338ca;
+}
+
+input[type="submit"]:active {
+    transform: scale(0.98);
+}
+
+#map {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+    border: 2px solid #333;
+}
+
+p {
+    font-size: 1.1rem;
+    line-height: 1.6;
+    color: #333;
+    margin-bottom: 1.5rem;
+    text-align: center;
+}
+/* Container for all item cards */
+#sales-box {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    padding: 20px;
+    background-color: #121212;
+}
+
+/* Individual Item Card */
+.item-card {
+    background: #1e1e1e;
+    border: 1px solid #333;
+    border-radius: 0px;
+    padding: 15px;
+    text-align: center;
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+    width: 15%;
+    display: inline-block;
+    margin-left: 10px;
+}
+
+/* Hover effect: lift and glow */
+.item-card:hover {
+    transform: translateY(-5px);
+    border-color: #00d4ff; /* Tech-blue glow */
+    box-shadow: 0 0 15px rgba(0, 212, 255, 0.2);
+}
+
+/* Product Image */
+.item-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    margin-bottom: 15px;
+    filter: grayscale(20%);
+}
+
+/* Product Title */
+.item-card h3 {
+    color: #ffffff;
+    font-size: 1.1rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin: 10px 0;
+}
+
+/* Price Tag */
+.price {
+    color: #00d4ff;
+    font-weight: bold;
+    font-size: 1.2rem;
+    margin-bottom: 15px;
+}
+
+/* Add to Cart Button */
+.item-card button {
+    width: 100%;
+    background-color: transparent;
+    color: #ffffff;
+    border: 2px solid #ffffff;
+    padding: 10px;
+    font-weight: 700;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.item-card button:hover {
+    background-color: #ffffff;
+    color: #121212;
+}
+
+#poster{
+    display: block;
+    margin: 20px auto;
+    max-width: 100%;
+    height: auto;
+}
+
+/* Footer Styles */
+footer {
+    width: 100%;
+    padding: 20px;
+    background-color: #333;
+    color: white;
+    text-align: center;
+}
+
